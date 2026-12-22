@@ -1,0 +1,16 @@
+/*
+ * Styles Firefox's internal about: pages (Settings, Add-ons, New Tab, etc.).
+ */
+
+@-moz-document url-prefix("about:") {
+  :root {
+    --button-border-radius: 8px !important;
+    --input-search-border-radius: 8px !important;
+  }
+
+  /* Side navigation (set on moz-page-nav, which redefines these over :root) */
+  moz-page-nav {
+    --page-nav-button-border-radius: 8px !important;
+    --page-nav-button-border-radius-focused: 8px !important;
+  }
+}

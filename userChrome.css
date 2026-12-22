@@ -1,0 +1,31 @@
+/*
+ * Styles Firefox's browser UI (tabs, toolbars, menus and panels).
+ */
+
+:root {
+  /* Top tabs */
+  --tab-border-radius: 8px !important;
+  --tab-min-height: 36px !important;
+  --tab-margin-block: 4px !important;
+
+  /* Toolbar */
+  --custom-inner-border-radius: 4px;
+
+  --toolbarbutton-border-radius: 8px !important;
+  --urlbar-border-radius: 8px !important;
+  --urlbar-inner-border-radius: 4px !important;
+
+  /* Menu */
+  --custom-panel-radius: 16px;
+  --custom-panel-padding: 8px; /* panel's inner padding, subtracted from the menu item radius */
+
+  --panel-border-radius: var(--custom-panel-radius) !important;
+  --panel-menuitem-border-radius: max(
+    0px,
+    calc(var(--custom-panel-radius) - var(--custom-panel-padding))
+  ) !important;
+}
+
+#main-button .button-background {
+  border-radius: var(--custom-inner-border-radius) !important;
+}
