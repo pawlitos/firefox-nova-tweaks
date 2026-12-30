@@ -29,3 +29,12 @@
 #main-button .button-background {
   border-radius: var(--custom-inner-border-radius) !important;
 }
+
+/* DialogBox */
+dialog {
+  --button-border-radius: 8px !important;
+}
+
+.dialogBox:not(.spotlightBox) {
+  --dialog-border-radius: 16px !important;
+}
